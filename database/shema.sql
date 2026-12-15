@@ -9,3 +9,11 @@ create table Adherents (
     statut ENUM("actif","suspendu") default "actif",
     date_inscription date 
 )
+create table ouvrage(
+    id_ouvrage PRIMARY KEY AUTO_INCREMENT ,
+    titre varchar(100),
+    auteur varchar(50),
+    annee_publication year ,
+    isbn UNIQUE varchar(15) not null,
+    nombre_exemplaires int 
+)
