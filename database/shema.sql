@@ -28,3 +28,9 @@ create table prets(
     FOREIGN KEY (id_adherent) REFERENCES adherents(id_adherent) ON DELETE RESTRICT,
     FOREIGN KEY (id_ouvrage) REFERENCES ouvrages(id_ouvrage) ON DELETE RESTRICT  
 )
+
+create table categories(
+    id_categorie int PRIMARY KEY auto_increment ,
+    libelle varchar(20) not null unique ,
+    description varchar(150) , 
+)
