@@ -34,3 +34,11 @@ create table categories(
     libelle varchar(20) not null unique ,
     description varchar(150) , 
 )
+
+create table ouvrage_categories(
+    id_ouvrage int not null ,
+    id_categorie int not null,
+    FOREIGN KEY(id_categorie) REFERENCES categories(id_categorie) on delete CASCADE,
+    FOREIGN KEY(id_ouvrage) REFERENCES ouvrage(id_ouvrage) on delete CASCADE,
+    PRIMARY KEY(id_ouvrage,id_categorie)
+    )
