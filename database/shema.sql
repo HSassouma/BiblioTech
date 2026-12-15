@@ -1,7 +1,7 @@
 create database bibliotech;
 use bibliotech;
 create table Adherents (
-    id_adherent PRIMARY KEY AUTO_INCREMENT ,
+    id_adherent int PRIMARY KEY AUTO_INCREMENT ,
     nom varchar(100),
     prenom varchar(100),
     email varchar(150),
@@ -10,10 +10,21 @@ create table Adherents (
     date_inscription date 
 )
 create table ouvrage(
-    id_ouvrage PRIMARY KEY AUTO_INCREMENT ,
+    id_ouvrage int PRIMARY KEY AUTO_INCREMENT ,
     titre varchar(100),
     auteur varchar(50),
     annee_publication year ,
     isbn UNIQUE varchar(15) not null,
     nombre_exemplaires int 
+)
+
+create table prets(
+    id_pret int  PRIMARY KEY AUTO_INCREMENT ,
+    id_adherent not null int ,
+    id_ouvrage not null int ,
+    date_sortie date not null,
+    date_retour_prevue date not null ,
+    date_retour_reelle date not null,
+    FOREIGN KEY (id_adherent) REFERENCES adherents(id_adherent) ON DELETE RESTRICT,
+    FOREIGN KEY (id_ouvrage) REFERENCES ouvrages(id_ouvrage) ON DELETE RESTRICT  
 )
