@@ -18,3 +18,27 @@ VALUES
 ('Mansouri', 'Lina', 'lina.mansouri@example.com', '0646789012', 'actif', '2026-09-02'),
 ('Boukili', 'Amine', 'amine.boukili@example.com', '0657890123', 'actif', '2026-09-20');
 
+INSERT INTO ouvrage
+(titre, auteur, annee_publication, isbn, nombre_exemplaires)
+VALUES
+('Le Petit Prince', 'Antoine de Saint-Exupery', 1943, '9780156012195', 5),
+('L Etranger', 'Albert Camus', 1942, '9782070360024', 3),
+('Les Miserables', 'Victor Hugo', 1862, '9782070409228', 4),
+('1984', 'George Orwell', 1949, '9780451524935', 6),
+('L Alchimiste', 'Paulo Coelho', 1988, '9780062315007', 2),
+('Clean Code', 'Robert C Martin', 2008, '9780132350884', 3),
+('The Pragmatic Programmer', 'David Thomas', 1999, '9780135957059', 2),
+('JavaScript The Good Parts', 'Douglas Crockford', 2008, '9780596517748', 4),
+('Python Crash Course', 'Eric Matthes', 2019, '9781593279288', 3),
+('Database System Concepts', 'Abraham Silberschatz', 2019, '9780078022159', 2),
+('Sapiens', 'Yuval Noah Harari', 2011, '9780062316097', 5),
+('A Brief History of Time', 'Stephen Hawking', 1988, '9780553380163', 3),
+('The Art of War', 'Sun Tzu', 2000, '9781590302255', 4),
+('Atomic Habits', 'James Clear', 2018, '9780735211292', 6),
+('Think and Grow Rich', 'Napoleon Hill', 1937, '9781585424337', 2),
+('The Republic', 'Plato', 2000, '9780140455113', 3),
+('Meditations', 'Marcus Aurelius', 180, '9780140449334', 2),
+('Introduction to Algorithms', 'Thomas Cormen', 2022, '9780262046305', 3),
+('Deep Work', 'Cal Newport', 2016, '9781455586691', 4),
+('The Psychology of Money', 'Morgan Housel', 2020, '9780857197689', 3);
+
