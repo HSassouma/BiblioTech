@@ -60,3 +60,33 @@ VALUES
 (1, 14, '2026-12-10', '2026-12-24', NULL),
 (2, 18, '2026-12-12', '2026-12-26', NULL),
 (3, 19, '2026-12-14', '2026-12-28', NULL);
+
+INSERT INTO categories (libelle, description) VALUES
+('Roman', 'Romans litteraires et historiques'),
+('Science', 'Ouvrages scientifiques'),
+('Informatique', 'Programmation et technologies'),
+('Histoire', 'Livres historiques'),
+('Developpement', 'Developpement personnel'),
+('Philosophie', 'Ouvrages de philosophie et reflexion');
+
+INSERT INTO ouvrage_categories (id_ouvrage, id_categorie) VALUES
+(1, 1), (1, 5),
+(2, 1), (2, 6),
+(3, 1), (3, 4),
+(4, 1), (4, 6),
+(5, 1), (5, 5),
+(6, 3),
+(7, 3),
+(8, 3),
+(9, 3),
+(10, 3),
+(11, 4), (11, 2),
+(12, 2),
+(13, 4), (13, 6),
+(14, 5),
+(15, 5),
+(16, 6),
+(17, 6),
+(18, 3),
+(19, 5),
+(20, 5);
