@@ -1,6 +1,6 @@
 create database bibliotech;
 use bibliotech;
-create table Adherents (
+create table adherents (
     id_adherent int PRIMARY KEY AUTO_INCREMENT ,
     nom varchar(100)not null,
     prenom varchar(100) not null,

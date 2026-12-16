@@ -1,5 +1,5 @@
 use bibliotech;
-INSERT INTO Adherents
+INSERT INTO adherents
 (nom, prenom, email, telephone, statut, date_inscription)
 VALUES
 ('Alaoui', 'Youssef', 'youssef.alaoui@example.com', '0612345678', 'actif', '2026-01-10'),
