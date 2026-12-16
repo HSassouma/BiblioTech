@@ -13,7 +13,7 @@ create table ouvrage(
     id_ouvrage int PRIMARY KEY AUTO_INCREMENT ,
     titre varchar(100) not null,
     auteur varchar(50) not null,
-    annee_publication year  not null ,
+    annee_publication SMALLINT UNSIGNED  not null ,
     isbn  varchar(15) not null UNIQUE,
     nombre_exemplaires int not null  check(nombre_exemplaires>=1)
    
